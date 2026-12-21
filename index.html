@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="MealMap turns the week’s meals into a practical grocery list.">
+  <title>MealMap — cook with a little less thinking</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="page">
+    <header class="masthead"><a class="wordmark" href="#today"><span class="mark">M</span>mealmap</a><div class="date" id="dateLabel"></div><button class="clear" id="clearAll">Clear week</button></header>
+    <section class="intro"><div><p class="overline">WEEKLY KITCHEN / 01</p><h1>Make dinner<br><i>decide itself.</i></h1><p class="intro-copy">Plan a handful of meals, keep the ingredients together, and leave the supermarket with a list that makes sense.</p></div><div class="week-note"><span class="note-label">THIS WEEK</span><strong id="plannedCount">0</strong><span>meals planned</span><div class="tiny-rule"></div><small>Nothing syncs. Everything stays in this browser.</small></div></section>
+    <section class="layout" id="today">
+      <div class="main-column"><div class="section-head"><div><p class="overline">02 / THE PLAN</p><h2>Seven easy places to start</h2></div><button class="text-button" id="suggestBtn">Suggest a meal ↗</button></div><div class="days" id="days"></div><div class="meal-board" id="mealBoard"></div></div>
+      <aside class="side-column"><section class="panel add-panel"><p class="overline">03 / ADD A MEAL</p><h2>What sounds good?</h2><form id="mealForm"><label>Meal name<input id="mealName" required maxlength="60" placeholder="e.g. Lemon chickpea pasta"></label><label>Day<select id="mealDay"><option value="0">Monday</option><option value="1">Tuesday</option><option value="2">Wednesday</option><option value="3">Thursday</option><option value="4">Friday</option><option value="5">Saturday</option><option value="6">Sunday</option></select></label><label>Ingredients <span class="hint">one per line</span><textarea id="mealIngredients" rows="4" placeholder="chickpeas&#10;lemon&#10;parsley"></textarea></label><button class="dark-button" type="submit">Add to week</button></form></section><section class="panel grocery-panel"><div class="section-head"><div><p class="overline">04 / SHOPPING</p><h2>Grocery list</h2></div><button class="text-button" id="copyBtn">Copy</button></div><div id="groceryList" class="grocery-list"><p class="empty">Add a meal and its ingredients to build the list.</p></div></section></aside>
+    </section>
+    <footer><span>MEALMAP · PRIVATE BY DEFAULT</span><span>Plan lightly. Cook well.</span></footer>
+  </main><script src="app.js"></script>
+</body></html>
